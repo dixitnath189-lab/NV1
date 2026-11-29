@@ -1,0 +1,5 @@
+{
+  "template": "https://zokoanime.video/stream/mal/{mal}/{episode}/{track}?color=ffbade&autostart={autoplay}",
+  "authorizedMalIds": [],
+  "catalogueAuthorized": false
+}
